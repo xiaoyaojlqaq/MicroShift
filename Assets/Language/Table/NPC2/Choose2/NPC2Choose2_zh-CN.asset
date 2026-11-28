@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC2Choose2_zh-CN
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: zh-CN
+  m_SharedData: {fileID: 11400000, guid: 2bff2f7ec8b9b3341a122cabc991a4d8, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3025407623168
+    m_Localized: "\u6C34\u56CA\u786E\u5B9E\u662F\u7A7A\u7684\u3002\u662F\u4F60\u62A2\u8D70\u4E86\u5B66\u5F92\u7684\u6C34\uFF0C\u5BB3\u6B7B\u4E86\u4ED6\u3002\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3107460792320
+    m_Localized: "\u5F53\u5E74\u4E0D\u662F\u4ED6\u62D6\u7D2F\u4F60\uFF0C\u662F\u4F60\u4E3A\u4E86\u72EC\u5360\u6C34\u6E90\u62A2\u8D70\u4E86\u4ED6\u7684\u751F\u8DEF\u3002\u4F60\u6D3B\u4E86\u4E0B\u6765\uFF0C\u5374\u7528\u6EE1\u5634\u8C0E\u8A00\u628A\u7F6A\u540D\u6263\u5728\u6B7B\u4EBA\u5934\u4E0A\u3002\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3274595418112
+    m_Localized: a
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

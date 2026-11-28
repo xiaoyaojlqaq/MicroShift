@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: CommonTable_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 2caf8b2be156fc34e87a585a56e6e8cb, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 6196609024
+    m_Localized: Start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119954522112
+    m_Localized: Setting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 188271345664
+    m_Localized: Quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2158176704708608
+    m_Localized: Home to the bough
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2158213144821760
+    m_Localized: Unreturned to the bough
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2159247552462848
+    m_Localized: '[ctrl] Into the memory'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2159479648468992
+    m_Localized: '[ctrl] Return'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2159734397911040
+    m_Localized: Yield to its will
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2159799740973056
+    m_Localized: Speak the truth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164539921055744
+    m_Localized: Death
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164738831728640
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164984026546176
+    m_Localized: Main Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2175084220956672
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3198814976000000
+    m_Localized: 'Current order : Captain'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199553865564160
+    m_Localized: 'Current order : Veteran guide'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199574371516416
+    m_Localized: 'Current order : Elderly woman'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199589995298816
+    m_Localized: 'Current order : Mountain climber'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199606852206592
+    m_Localized: 'Current order : Polar scientist'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

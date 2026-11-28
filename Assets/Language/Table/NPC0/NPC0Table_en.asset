@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC0Table_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 2fdb481f933a535408509ecad0726205, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 5085118464
+    m_Localized: Come here. I don't have much left.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 116448083968
+    m_Localized: What are you? Who?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 190632738816
+    m_Localized: "K\u0113. The one before you.\t"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 258349776896
+    m_Localized: You smell of the tree. Last night, it left me.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 290171961344
+    m_Localized: Left?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 340096761856
+    m_Localized: I've already returned to the Branch. What's talking to you now is
+      what's left of me.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 384929677312
+    m_Localized: "The Branch?\r"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 424834285568
+    m_Localized: You'll understand when you go back to the tree.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 466706022400
+    m_Localized: Three days ago I could still walk into their memories.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 518522454016
+    m_Localized: "Step across time. Or shrink down to the size of a seed \u2014 and
+      find the thing they still long to see."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 551875559424
+    m_Localized: The power is in you now. Inherit my will.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 596754612224
+    m_Localized: Five people lie in the ward. Each carries a regret. None will last
+      the winter.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 653117669376
+    m_Localized: Will they return to the Branch too?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 692246331392
+    m_Localized: No. They refuse.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 723410010112
+    m_Localized: If they don't return, the weight of their regret will twist our
+      world.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 761838223360
+    m_Localized: So do what you can. Make them return.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 810412457984
+    m_Localized: Me? Me?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 838128418816
+    m_Localized: ...I'm going to sleep for a while.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

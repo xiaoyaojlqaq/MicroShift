@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC4Table2_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: b38c6df39912ad5499978875b9048a30, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 4354221850624
+    m_Localized: 'Has this thing been sitting there all along? '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4421364269056
+    m_Localized: a
+    m_Metadata:
+      m_Items: []
+  - m_Id: 11858486018048
+    m_Localized: 'You found it at the canyon exit, did you not?! I knew that coward
+      left me and ran! Give it to me now, and let me die holding on to this rage!
+
+'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

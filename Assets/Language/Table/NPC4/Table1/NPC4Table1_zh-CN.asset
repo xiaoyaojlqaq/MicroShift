@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC4Table1_zh-CN
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: zh-CN
+  m_SharedData: {fileID: 11400000, guid: 518041d08a8387d418da6e25ccadcbc4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 4159098634240
+    m_Localized: "\u56DB\u5341\u5E74\u4E86\u2026\u2026\u6211\u6BCF\u5929\u90FD\u5728\u8BC5\u5492\u6211\u90A3\u4E2A\u755C\u751F\u4E0D\u5982\u7684\u4EB2\u5F1F\u5F1F\uFF01\u5F53\u5E74\u6211\u4EEC\u5728\u5927\u88C2\u8C37\u906D\u9047\u5C71\u4F53\u6ED1\u5761\uFF0C\u6211\u7684\u53CC\u817F\u88AB\u843D\u77F3\u7838\u65AD\uFF0C\u56F0\u5728\u6F06\u9ED1\u7684\u65AD\u5D16\u5CA9\u67B6\u4E0A\u52A8\u5F39\u4E0D\u5F97\u3002"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4225750319104
+    m_Localized: "\u90A3\u4E2A\u8D2A\u751F\u6015\u6B7B\u7684\u4E1C\u897F\uFF0C\u7ADF\u7136\u8D81\u7740\u591C\u8272\u62A2\u8D70\u4E86\u6211\u4EEC\u552F\u4E00\u7528\u6765\u53D1\u4FE1\u53F7\u6C42\u6551\u7684\u9EC4\u94DC\u98CE\u706F\uFF0C\u4E22\u4E0B\u4E00\u53E5\u2018\u6211\u53EF\u4E0D\u60F3\u966A\u4F60\u6B7B\u5728\u8FD9\u513F\u2019\uFF0C\u5C31\u4E00\u4E2A\u4EBA\u987A\u7740\u5CE1\u8C37\u51FA\u53E3\u9003\u547D\u53BB\u4E86\uFF01"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4318213750784
+    m_Localized: "\u867D\u7136\u641C\u6551\u961F\u7B2C\u4E8C\u5929\u649E\u5927\u8FD0\u627E\u5230\u4E86\u6211\uFF0C\u4F46\u4ED6\u5374\u5E26\u7740\u90A3\u76CF\u706F\u4EBA\u95F4\u84B8\u53D1\uFF0C\u518D\u4E5F\u6CA1\u6562\u9732\u9762\u2026\u2026"
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -17,17 +17,19 @@ public class PlayerTrigger : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("NPC") && !playerControl.isEnterDialogue)
+        if (collision.CompareTag("NPC") && WorldTime.isDaytime && !playerControl.isEnterDialogue)
         {
+            NPCControl nPCControl = collision.GetComponentInParent<NPCControl>();
+            if (nPCControl.localizationTable.Length < nPCControl.currLocalizationTable + 1) return;
             Debug.Log("enter");
             playerControl.isEnterDialogue = true;
-            NPCControl nPCControl = collision.GetComponentInParent<NPCControl>();
+
             nPCControl.SwitchState(StateType.Dialogue);
             nPCControl.isEnterDialogue = true;
             action = (InputAction.CallbackContext ctx) =>
             {
                 DialogueManager.intance.DialogueShow(nPCControl.localizationTable[nPCControl.currLocalizationTable],
-                    playerControl, 
+                    playerControl,
                     nPCControl);
             };
             InputManager.Instance.InteractPerformed += action;
@@ -36,10 +38,16 @@ public class PlayerTrigger : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.CompareTag("NPC") && playerControl.isEnterDialogue)
+        if (collision.CompareTag("NPC"))
         {
-            collision.GetComponentInParent<NPCControl>().isEnterDialogue = false;
+            if (collision.GetComponentInParent<NPCControl>())
+            {
+                collision.GetComponentInParent<NPCControl>().isEnterDialogue = false;
+            }
+            
             playerControl.isEnterDialogue = false;
+            playerControl.DialogueImage.SetActive(false);
+            DialogueManager.intance.ExitDialogue();
             InputManager.Instance.InteractPerformed -= action;
         }
     }

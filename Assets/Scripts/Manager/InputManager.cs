@@ -17,10 +17,11 @@ public sealed class InputManager : MonoBehaviour
     public event Action<InputAction.CallbackContext> JumpPerformed;
     public event Action<InputAction.CallbackContext> JumpCanceled;
     public event Action<InputAction.CallbackContext> JumpStarted;
+    public event Action<InputAction.CallbackContext> EscPerformed;
 
     private PlayerInputs inputActions;
     private bool callbacksRegistered;
-
+    public bool isMove;
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -98,6 +99,7 @@ public sealed class InputManager : MonoBehaviour
         inputActions.PlayerControl.Jump.performed += HandleJumpPerformed;
         inputActions.PlayerControl.Jump.canceled += HandleJumpCanceled;
         inputActions.PlayerControl.Jump.started += HandleJumpStarted;
+        inputActions.PlayerControl.Esc.performed += HandleEscPerformed;
         callbacksRegistered = true;
     }
 
@@ -111,6 +113,7 @@ public sealed class InputManager : MonoBehaviour
         }
 
         inputActions.PlayerControl.Move.performed -= HandleMovePerformed;
+        inputActions.PlayerControl.Move.started -= HandleMoveStarted;
         inputActions.PlayerControl.Move.canceled -= HandleMoveCanceled;
         inputActions.PlayerControl.InterAct.performed -= HandleInteractPerformed;
         inputActions.PlayerControl.BodyShapeShift.performed -= HandleBodyShapeShiftPerformed;
@@ -120,7 +123,12 @@ public sealed class InputManager : MonoBehaviour
         inputActions.PlayerControl.Jump.performed -= HandleJumpPerformed;
         inputActions.PlayerControl.Jump.canceled -= HandleJumpCanceled;
         inputActions.PlayerControl.Jump.started -= HandleJumpStarted;
+        inputActions.PlayerControl.Esc.performed -= HandleEscPerformed;
         callbacksRegistered = false;
+    }
+    private void OnDestroy()
+    {
+        UnregisterCallbacks();
     }
 
     private void HandleMovePerformed(InputAction.CallbackContext context)
@@ -129,11 +137,15 @@ public sealed class InputManager : MonoBehaviour
     }
     private void HandleMoveStarted(InputAction.CallbackContext context)
     {
+        isMove = true;
         MoveStarted?.Invoke(context);
+
     }
     private void HandleMoveCanceled(InputAction.CallbackContext context)
     {
+        isMove = false;
         MoveCanceled?.Invoke(context);
+
     }
 
     private void HandleInteractPerformed(InputAction.CallbackContext context)
@@ -168,5 +180,11 @@ public sealed class InputManager : MonoBehaviour
     private void HandleJumpStarted(InputAction.CallbackContext context)
     {
         JumpStarted?.Invoke(context);
+    }
+
+
+    private void HandleEscPerformed(InputAction.CallbackContext context)
+    {
+        EscPerformed?.Invoke(context);
     }
 }

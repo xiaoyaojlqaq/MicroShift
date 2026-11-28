@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC3Table1_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: e052cccd673599b41b4fe8d309498367, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3282254217216
+    m_Localized: Everyone in town laughs behind my back about how foolish I am, saying
+      that he went to the city, married up, and took a rich merchant's daughter,
+      and forgot all about me long ago... They are talking nonsense! He is not that
+      kind of faithless man!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3380631617536
+    m_Localized: "Fifty years ago, before he left the forest region, he promised
+      me with his own lips that he would hide the carved wooden music box \u2014
+      our token of love \u2014 in an old hollow tree deep in the woods, and come
+      back for it and give it to me once he had earned enough."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3551515951104
+    m_Localized: Please, go deep into the I truly want to prove that he did not lie
+      to me, and that these fifty years of waiting were not wasted...
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

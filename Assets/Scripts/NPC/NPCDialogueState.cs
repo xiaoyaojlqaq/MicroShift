@@ -19,6 +19,7 @@ public class NPCDialogueState : INPCState
         control.rigidbody.velocity = Vector2.zero;
         control.WaitDialogueImage.SetActive(true);
         //control.DialogueImage.SetActive(false);
+        control.animator.SetBool("isRun", false);
         InputManager.Instance.InteractPerformed += WaitForDialogue;
     }
 
@@ -32,6 +33,7 @@ public class NPCDialogueState : INPCState
         {
             control.SwitchState(StateType.Idle);
         }
+
     }
 
     public void ExitState()
@@ -39,18 +41,11 @@ public class NPCDialogueState : INPCState
         control.WaitDialogueImage.SetActive(false);
         control.DialogueImage.SetActive(false);
         control.isEnterDialogue = false;
-        InputManager.Instance.InteractPerformed -= WaitForDialogue;
     }
 
     void WaitForDialogue(InputAction.CallbackContext ctx)
     {
-        //bool isExDia = false;
-        //isExDia = !isExDia;
         control.WaitDialogueImage.SetActive(false);
-        //control.DialogueImage.SetActive(true);
-        //if (!isExDia)
-        //{
-        //    control.SwitchState(StateType.Idle);
-        //}
+        InputManager.Instance.InteractPerformed -= WaitForDialogue;
     }
 }

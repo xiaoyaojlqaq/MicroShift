@@ -10,10 +10,15 @@ using UnityEngine.SceneManagement;
 using UnityEngine.Serialization;
 using UnityEngine.UI;
 using System.Collections;
+using System;
+using Cinemachine;
+using UnityEngine.Rendering;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerControl : MonoBehaviour
 {
+    [HideInInspector]public Transform Birthplace;
+
     [SerializeField, Min(0f)] private float runSpeed = 10f;
     [SerializeField, Min(0f)] private float jumpForce = 5f;
     [SerializeField, Min(0f)] private float strengthJumpForce = 10f;
@@ -36,7 +41,7 @@ public class PlayerControl : MonoBehaviour
     [SerializeField] private ParticleSystem moveEffect;
     [SerializeField] private ParticleSystem jumpEffect;
 
-    private Rigidbody2D body;
+    [HideInInspector]public Rigidbody2D body;
     Animator animator;
     private InputManager inputManager;
     private Vector3 initialScale;
@@ -52,14 +57,14 @@ public class PlayerControl : MonoBehaviour
     private bool jumpRequested;
     private bool inputsBound;
     private bool isStrengthJump;
-    private bool canMove;
+    public static bool canMove;
 
     //time space shift
     [SerializeField]private Vector2 originPos;
     [SerializeField]private int originScene;
 
     [SerializeField]private Vector2 shiftPos;
-    [SerializeField]private int shiftScene;
+    [SerializeField]public int shiftScene;
 
     bool isInOriginScene;
 
@@ -67,6 +72,19 @@ public class PlayerControl : MonoBehaviour
 
     public GameObject DialogueImage;
     [HideInInspector]public LocalizeStringEvent stringEvent;
+
+    public bool canTimeSpaceShift;
+
+    public static Action<bool> deathAction;
+    public CinemachineVirtualCamera virtualCamera;
+    public GameObject ShiftTipCanvas;
+    public GameObject ReturnTipCanvas;
+    [HideInInspector] public static bool isAcceptTask;
+    [HideInInspector] public static bool isFinshTask;
+
+    public GameObject interActionTipCanvas;
+    public static Action<bool> interAction;
+    public static bool isDead;
     private void Awake()
     {
         body = GetComponent<Rigidbody2D>();
@@ -99,7 +117,10 @@ public class PlayerControl : MonoBehaviour
 
     private void Start()
     {
-
+        shiftScene = 0;
+        virtualCamera.m_Lens.OrthographicSize = 4.1f;
+        deathAction = Dead;
+        canTimeSpaceShift = false;
         canMove = true;
         currJumpForce = jumpForce;
         currShapeShiftTime = maxShapeShiftTime;
@@ -110,6 +131,10 @@ public class PlayerControl : MonoBehaviour
             Debug.LogError("InputManager instance was not found in the scene.", this);
             enabled = false;
         }
+        interAction = (bool isbool) =>
+        {
+            interActionTipCanvas.SetActive(isbool);
+        };
     }
 /*
     private void OnEnable()
@@ -143,16 +168,30 @@ public class PlayerControl : MonoBehaviour
     }
     private void Update()
     {
+        canTimeSpaceShift = (isAcceptTask && !(TimeSpaceShiftShaderControl.instance.playable.state == UnityEngine.Playables.PlayState.Playing) && !WorldTime.isDaytime && shiftScene != 0 && NPCControl.IsSleep) || (isFinshTask);
+        if (canTimeSpaceShift && isAcceptTask) ShiftTipCanvas.SetActive(true);
+        else if (isFinshTask) ReturnTipCanvas.SetActive(true);
+        else{ ShiftTipCanvas.SetActive(false); ReturnTipCanvas.SetActive(false); }
+
+        if (Birthplace == null)
+        {
+            Birthplace = GameObject.Find("Birthplace").transform;
+            transform.position = Birthplace.position;
+        }
         ShapeShiftTimeReStore();
         BodyShapeShiftUpdated();
-        animator.SetFloat("speed", Mathf.Abs(pendingMovement.x));
     }
 
     private void FixedUpdate()
     {
-        if (canMove) body.velocity = new Vector2(pendingMovement.x * runSpeed * currBodyShapeNumShiftScale, body.velocity.y);
+        if (canMove)
+        {
+            body.velocity = new Vector2(pendingMovement.x * runSpeed * currBodyShapeNumShiftScale, body.velocity.y);
+            animator.SetFloat("speed", Mathf.Abs(pendingMovement.x));
+        }
         else
         {
+            animator.SetFloat("speed", 0);
             body.velocity = new Vector2(0, body.velocity.y);
             StopMoveEffect();
         }
@@ -162,11 +201,15 @@ public class PlayerControl : MonoBehaviour
             animator.SetTrigger("JumpTrigger");
             jumpRequested = false;
             body.AddForce(Vector2.up * currJumpForce * currBodyShapeNumShiftScale, ForceMode2D.Impulse);
+            AudioManager.instance.PlayAudio(AudioClipType.PlayerJump);
+
         }
         else if (isStrengthJump && isInGround)
         {
             isStrengthJump = false;
             body.AddForce(Vector2.up * currJumpForce * currBodyShapeNumShiftScale, ForceMode2D.Impulse);
+            AudioManager.instance.PlayAudio(AudioClipType.PlayerJump);
+
         }
         else
         {
@@ -197,8 +240,8 @@ public class PlayerControl : MonoBehaviour
     */
     private void Move(InputAction.CallbackContext context)
     {
+        if (Time.timeScale == 0) return;
         Vector2 movement = context.ReadValue<Vector2>();
-
         if (Mathf.Abs(movement.x) > 0.01f)
         {
             if (isInGround) PlayMoveEffect();
@@ -208,13 +251,18 @@ public class PlayerControl : MonoBehaviour
         }
 
         pendingMovement = movement;
-            
+        if (!canMove) return;
+        if (isInGround)
+        {
+            AudioManager.instance.PlayAudio(AudioClipType.PlayerRun);
+        }
     }
 
     private void MoveEnd(InputAction.CallbackContext context)
     {
         pendingMovement = Vector2.zero;
         StopMoveEffect();
+        AudioManager.instance.PlayAudio(AudioClipType.PlayerNone);
     }
 
     private void JumpStarted(InputAction.CallbackContext context)
@@ -253,12 +301,11 @@ public class PlayerControl : MonoBehaviour
             Debug.Log("JumpPerformed");
             currJumpForce = jumpForce;
             jumpRequested = true;
-
         }
-        if(context.interaction is HoldInteraction)
+        if (context.interaction is HoldInteraction)
         {
             currJumpForce = jumpForce;
-            currJumpForce += (float)context.duration * 3;
+            currJumpForce += (float)context.duration * 1.5f;
             currJumpForce = Mathf.Clamp(currJumpForce, jumpForce, strengthJumpForce);
             isStrengthJump = true;
             jumpEffect.Stop();
@@ -271,10 +318,10 @@ public class PlayerControl : MonoBehaviour
     {
         if (context.interaction is HoldInteraction)
         {
-            if (context.duration <= 5 && context.duration >= 0.5)
+            if (context.duration <= 3.5 && context.duration >= 0.3)
             {
                 currJumpForce = jumpForce;
-                currJumpForce += (float)context.duration * 3;
+                currJumpForce += (float)context.duration * 1.5f;
                 currJumpForce = Mathf.Clamp(currJumpForce, jumpForce, strengthJumpForce);
                 isStrengthJump = true;
                 jumpEffect.Stop();
@@ -378,26 +425,34 @@ public class PlayerControl : MonoBehaviour
 
     public void Time_spaceShift(InputAction.CallbackContext ctx) 
     {
-        if (TimeSpaceShiftShaderControl.instance.playable.state == UnityEngine.Playables.PlayState.Playing) return;
+
+        if (!canTimeSpaceShift) return;
         TimeSpaceShiftShaderControl.instance.PlayAnima();
         StartCoroutine(Time_spaceShiftDelay());
+        isAcceptTask = false;
+        isFinshTask = false;
     }
     
     public void Time_spaceShift(int shiftScene, Vector2 shiftPosition)
     {
         if (isInOriginScene)
         {
-            originPos = new Vector2(transform.position.x, transform.position.y);
+            isAcceptTask = false;
+            //originPos = new Vector2(transform.position.x, transform.position.y);
             originScene = SceneManager.GetActiveScene().buildIndex;
             SceneManager.LoadScene(shiftScene);
-            transform.position = shiftPosition;
+            //transform.position = shiftPosition;
+            virtualCamera.m_Lens.OrthographicSize = 7f;
         }
         else
         {
-            shiftPos = new Vector2(transform.position.x, transform.position.y);
+            isAcceptTask = false;
+            isFinshTask = false;
+            //shiftPos = new Vector2(transform.position.x, transform.position.y);
             this.shiftScene = SceneManager.GetActiveScene().buildIndex;
             SceneManager.LoadScene(originScene);
-            transform.position = originPos;
+            //transform.position = originPos;
+            virtualCamera.m_Lens.OrthographicSize = 4.1f;
         }
         isInOriginScene = !isInOriginScene;
     }
@@ -408,7 +463,20 @@ public class PlayerControl : MonoBehaviour
         Time_spaceShift(shiftScene, shiftPos);
 
     }
+    void Dead(bool isDead)
+    {
 
+        if (isDead)
+        {
+            animator.SetBool("isDead", true);
+        }
+        else
+        {
+            animator.SetBool("isDead", false);
+            canMove = true;
+            transform.position = Birthplace.position;
+        }
+    }
     private void OnValidate()
     {
         // Keep a zero or negative shape scale from making the player disappear in play mode.

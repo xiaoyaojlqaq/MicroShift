@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC1Table1_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 2a1431e3d974f9f43b81c7d1b9c93968, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 52728217600
+    m_Localized: Why are you always so silent all day long?
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1144786567168
+    m_Localized: They all call me a coward who fears death, saying that I abandoned
+      the first mate and fled alone during the shipwreck... A pack of lies!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1244858466304
+    m_Localized: "My navigator's pocket watch fell into that sea. Inside the lid
+      was engraved what the first mate once said to me\u2014'To the bravest captain,
+      no matter how rough the seas, my back is always with you"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1325032587264
+    m_Localized: "\u2026"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1485393536532480
+    m_Localized: If I could retrieve that watch from the seabed, everyone would know
+      I am innocent, that the first mate never bore me any grudge...
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

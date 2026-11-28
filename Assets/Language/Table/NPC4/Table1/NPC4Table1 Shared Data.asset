@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: NPC4Table1 Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: NPC4Table1
+  m_TableCollectionNameGuidString: 518041d08a8387d418da6e25ccadcbc4
+  m_Entries:
+  - m_Id: 4159098634240
+    m_Key: npc0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4225750319104
+    m_Key: npc1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4318213750784
+    m_Key: npc2
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 999871205952978956
+  references:
+    version: 2
+    RefIds:
+    - rid: 999871205952978956
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1795777058171

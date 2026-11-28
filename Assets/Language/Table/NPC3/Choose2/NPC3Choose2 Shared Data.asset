@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: NPC3Choose2 Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: NPC3Choose2
+  m_TableCollectionNameGuidString: 6a2059411d1ccfa48b48838c201533a2
+  m_Entries:
+  - m_Id: 4076223381504
+    m_Key: player0
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4150118629376
+    m_Key: player1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4204774604800
+    m_Key: npc2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4270688092160
+    m_Key: bad3
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 999871205952978954
+  references:
+    version: 2
+    RefIds:
+    - rid: 999871205952978954
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1795777013765

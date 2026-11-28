@@ -8,6 +8,9 @@
         },
         {
             "m_Id": "af18299ebe954ff9ba95397a6a36e823"
+        },
+        {
+            "m_Id": "e127c7194d494f21a8b8ded1be30f281"
         }
     ],
     "m_Keywords": [],
@@ -47,6 +50,9 @@
         },
         {
             "m_Id": "f3245b48877d4a649e6181fb0efc5fe9"
+        },
+        {
+            "m_Id": "a0083b08e0a74a71a345ca60a74d61bb"
         }
     ],
     "m_GroupDatas": [],
@@ -92,6 +98,20 @@
                     "m_Id": "b4528542c2c546dba3d6d8f9dd364d39"
                 },
                 "m_SlotId": 2
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "a0083b08e0a74a71a345ca60a74d61bb"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "54edc401d7c24756a60c4f679d71af74"
+                },
+                "m_SlotId": 1
             }
         },
         {
@@ -173,6 +193,19 @@
             "m_Id": "71cf7152cad74d48955301209ed16737"
         }
     ]
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Texture2DMaterialSlot",
+    "m_ObjectId": "008078a4668a45ac838f91f629a0bdee",
+    "m_Id": 0,
+    "m_DisplayName": "Texture2D",
+    "m_SlotType": 1,
+    "m_Hidden": false,
+    "m_ShaderOutputName": "Out",
+    "m_StageCapability": 3,
+    "m_BareResource": false
 }
 
 {
@@ -500,6 +533,9 @@
         },
         {
             "m_Id": "af18299ebe954ff9ba95397a6a36e823"
+        },
+        {
+            "m_Id": "e127c7194d494f21a8b8ded1be30f281"
         }
     ]
 }
@@ -732,6 +768,42 @@
     "m_Value": 1.0,
     "m_DefaultValue": 1.0,
     "m_Labels": []
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.PropertyNode",
+    "m_ObjectId": "a0083b08e0a74a71a345ca60a74d61bb",
+    "m_Group": {
+        "m_Id": ""
+    },
+    "m_Name": "Property",
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": {
+            "serializedVersion": "2",
+            "x": -841.5507202148438,
+            "y": 288.96624755859377,
+            "width": 0.0,
+            "height": 0.0
+        }
+    },
+    "m_Slots": [
+        {
+            "m_Id": "008078a4668a45ac838f91f629a0bdee"
+        }
+    ],
+    "synonyms": [],
+    "m_Precision": 0,
+    "m_PreviewExpanded": true,
+    "m_DismissedVersion": 0,
+    "m_PreviewMode": 0,
+    "m_CustomColors": {
+        "m_SerializableColors": []
+    },
+    "m_Property": {
+        "m_Id": "e127c7194d494f21a8b8ded1be30f281"
+    }
 }
 
 {
@@ -978,6 +1050,36 @@
         "y": 0.0
     },
     "m_Labels": []
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Texture2DShaderProperty",
+    "m_ObjectId": "e127c7194d494f21a8b8ded1be30f281",
+    "m_Guid": {
+        "m_GuidSerialized": "1c17cae4-b813-4cb6-82a6-1ee1ef77abb4"
+    },
+    "m_Name": "Texture2D",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "Texture2D",
+    "m_DefaultReferenceName": "_Texture2D",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_Value": {
+        "m_SerializedTexture": "{\"texture\":{\"fileID\":8400000,\"guid\":\"7cde0d8e8d9c2f542883381d27cab91b\",\"type\":2}}",
+        "m_Guid": ""
+    },
+    "isMainTexture": false,
+    "useTilingAndOffset": false,
+    "m_Modifiable": true,
+    "m_DefaultType": 0
 }
 
 {

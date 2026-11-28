@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC4Choose1_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: c98aac7568fe18545a046dc1533d660c, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 4480512344064
+    m_Localized: 'That is right, I picked it up on the way to the exit. He really
+      did leave you and run.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4537026396160
+    m_Localized: 'I found it beside the escape route. He really was thinking only
+      of saving his own skin, and left you alone in the dark.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4596887502848
+    m_Localized: 'Good! Very good! I curse him to a wretched death! Even as a ghost
+      I will never let him off!!
+
+'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

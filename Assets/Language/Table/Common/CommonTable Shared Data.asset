@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: CommonTable Shared Data
+  m_EditorClassIdentifier: 
+  m_TableCollectionName: CommonTable
+  m_TableCollectionNameGuidString: 2caf8b2be156fc34e87a585a56e6e8cb
+  m_Entries:
+  - m_Id: 6196609024
+    m_Key: start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 119954522112
+    m_Key: setting
+    m_Metadata:
+      m_Items: []
+  - m_Id: 188271345664
+    m_Key: quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2158176704708608
+    m_Key: tip1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2158213144821760
+    m_Key: tip2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2159247552462848
+    m_Key: shiftTip1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2159479648468992
+    m_Key: shiftTip2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2159734397911040
+    m_Key: DialogueChoose1
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2159799740973056
+    m_Key: DialogueChoose2
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164539921055744
+    m_Key: death
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164738831728640
+    m_Key: continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2164984026546176
+    m_Key: Main Menu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 2175084220956672
+    m_Key: pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3198814976000000
+    m_Key: NPC1Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199553865564160
+    m_Key: NPC2Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199574371516416
+    m_Key: NPC3Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199589995298816
+    m_Key: NPC4Name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3199606852206592
+    m_Key: NPC5Name
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 999871001835601930
+  references:
+    version: 2
+    RefIds:
+    - rid: 999871001835601930
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1795018513412

@@ -46,7 +46,8 @@ public class NPCRunState : INPCState
 
     void Run()
     {
-        if(control.transform.position.x < control.runRange[0].position.x)
+        control.SleepTrigger();
+        if (control.transform.position.x < control.runRange[0].position.x)
         {
             isChangeDir = true;
             control.rigidbody.velocity = new Vector2(control.runSpeed, control.rigidbody.velocity.y);

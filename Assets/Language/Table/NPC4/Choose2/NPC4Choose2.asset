@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be51871efa6c3e4eae1703925c8f5ac, type: 3}
+  m_Name: NPC4Choose2
+  m_EditorClassIdentifier: 
+  m_SharedTableData: {fileID: 11400000, guid: ccf70b566e7580447974da710d99c766, type: 2}
+  m_Tables:
+  - {fileID: 11400000, guid: 64746c08c3ab48c4b9ead6628d6ed7c0, type: 2}
+  - {fileID: 11400000, guid: 168c077a2a8caf746a4b8654fc0c8cb2, type: 2}
+  m_Extensions: []
+  m_Group: String Table
+  references:
+    version: 2
+    RefIds: []

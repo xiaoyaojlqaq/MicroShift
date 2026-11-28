@@ -43,6 +43,21 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Scene
+    uniqueID: 1533551029
+    locked: 0
+  - name: NPC
+    uniqueID: 1975735377
+    locked: 0
   - name: Player
     uniqueID: 4287552853
+    locked: 0
+  - name: Ground
+    uniqueID: 1503404321
+    locked: 0
+  - name: Prop
+    uniqueID: 1835016739
+    locked: 0
+  - name: UI
+    uniqueID: 3057197739
     locked: 0

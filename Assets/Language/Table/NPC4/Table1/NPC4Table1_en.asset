@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC4Table1_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 518041d08a8387d418da6e25ccadcbc4, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 4159098634240
+    m_Localized: Forty years... Every single day I curse my own brother, who is worse
+      than a beast! Back then a landslide hit us in the great rift valley, falling
+      rocks crushed both my legs, and I was trapped on a dark cliff ledge, unable
+      to move.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4225750319104
+    m_Localized: 'That coward, so afraid to die, snatched the only brass storm lantern
+      we had for signalling for help, under cover of darkness, tossed off an "I am
+      not dying here with you", and ran off alone toward the canyon exit! '
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4318213750784
+    m_Localized: The rescue team stumbled on me by sheer luck the next day, but he
+      vanished with that lamp and never dared show his face again...
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

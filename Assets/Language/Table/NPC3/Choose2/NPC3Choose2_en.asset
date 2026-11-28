@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC3Choose2_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 6a2059411d1ccfa48b48838c201533a2, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 4076223381504
+    m_Localized: 'Nothing ever happened to him. This is the letter he left behind
+      when he abandoned you for the capital.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4150118629376
+    m_Localized: 'The people in town did not lie to you. He despised the poverty
+      here, snapped the music box''s spring himself, and took the train to the city
+      to marry into a rich merchant''s family.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4204774604800
+    m_Localized: 'Fifty years! I waited fifty years like some kind of joke!! I hate
+      him! I will never forgive him, not even in death!!
+
+'
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

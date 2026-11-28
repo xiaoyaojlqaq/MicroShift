@@ -17,8 +17,117 @@ MonoBehaviour:
     m_SerializedData: []
   m_GUID: f1e46889538b84a44ad40e9cfd9543fb
   m_SerializeEntries:
+  - m_GUID: 013ee07ee89f1f245ad8350d97fe1747
+    m_Address: NPC4Choose1_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c061904c78555948b6afa28c815cd80
+    m_Address: NPC4Table2_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0e2fdbb28e3f26f46823ef9ea495fa1c
+    m_Address: NPC1Table2_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 166d9605706ac874bb01317610094617
     m_Address: Choose2 Table_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 168c077a2a8caf746a4b8654fc0c8cb2
+    m_Address: NPC4Choose2_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 21041d0c618a7ab47a05be9e93e78d48
+    m_Address: NPC2EndAnima_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44c9129f3aff77d42bce4ed45503cbd6
+    m_Address: NPC2Choose2_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ddcfc17e43c82c46872588669dabb2a
+    m_Address: NPC5Choose2_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5256b35f93ec8dd469984492ada9780d
+    m_Address: NPC0Table_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7040e231fed6446438408a55f8b989b6
+    m_Address: CommonTable_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7467bf0bda4099e48b4b3885fa5b5fea
+    m_Address: NPC3EndAnima_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74b05e5682e7034408470d245a0b3abd
+    m_Address: NPC5Choose1_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 74b2b0c37e706f34fb7128e246c5718c
+    m_Address: NPC1EndAnimaTable_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7a43f24998895af449a2d49778713d58
+    m_Address: NPC4EndAnima_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7bfb8b0bb043da141afac369c7c62d65
+    m_Address: NPC3Table2_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82cf5f100bf10a5458257f5f47c9ebc2
+    m_Address: NPC5EndAnima_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    - Preload
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 88be3890a372af644a12f1f1617aa570
+    m_Address: NPC1 Choose1_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a3cee9e90ae1b146b55bda395a6ffd0
+    m_Address: NPC2Choose1_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ec995261d62c4e4d82e627a7e09d2ba
+    m_Address: NPC5Table1_en
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale-en
@@ -29,8 +138,62 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale-en
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a10886335dd67f54c86dbf3186613e62
+    m_Address: NPC1Table1_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5c0a8e0efc7fa942b08e57129bd80ca
+    m_Address: NPC2Table2_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b201dd51358c4db488f016f1c655b941
     m_Address: New Table_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3aef9cfab452424882b37cdc1999c2b
+    m_Address: NPC5Table2_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf8b50f1e554cff468de23ea94bae8e5
+    m_Address: NPC3Choose1_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c328aad6006cece40bd2603755fb99bb
+    m_Address: NPC4Table1_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c463b2c60ee27354e950b9c86ebcb72e
+    m_Address: NPC2Table1_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c8e1fb88d2f65894f9e875ecbba4301d
+    m_Address: NPC1 Choose2_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5783c4ff3e32944f95ff68f39d4ddaf
+    m_Address: NPC3Table1_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f40612c51964be441b6632a7d8b2b8f9
+    m_Address: NPC3Choose2_en
     m_ReadOnly: 1
     m_SerializedLabels:
     - Locale-en

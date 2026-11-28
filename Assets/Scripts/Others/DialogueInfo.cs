@@ -10,4 +10,5 @@ public class DialogueInfo
     public string tableName;
     public string choose1Table;
     public string choose2Table;
+    public bool haveTask;
 }

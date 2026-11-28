@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC2Choose2_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 2bff2f7ec8b9b3341a122cabc991a4d8, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3025407623168
+    m_Localized: 'The canteen really is empty. You took the apprentice''s water,
+      and that is what killed him.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3107460792320
+    m_Localized: "He was not holding you back \u2014 you robbed him of his only way
+      to live so that you could keep the water for yourself. You survived, and then
+      pinned the blame on a dead man with a mouthful of lies.\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3274595418112
+    m_Localized: a
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

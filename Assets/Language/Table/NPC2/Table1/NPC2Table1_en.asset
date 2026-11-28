@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC2Table1_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 3c5e1ab5867d4a4469a136091754c5ac, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 1608332656640
+    m_Localized: Back then we ran into a sandstorm in the Black Wind Gobi, and there
+      was nowhere near enough water for two people! That boy could not walk halfway
+      through and insisted on sharing my water... how could I possibly give away
+      half of the water that would keep me alive?!
+    m_Metadata:
+      m_Items: []
+  - m_Id: 1699575545856
+    m_Localized: I left that empty copper army canteen in a crack in the desert rocks,
+      and I can never get it back again.
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

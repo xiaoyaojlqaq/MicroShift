@@ -17,18 +17,153 @@ MonoBehaviour:
     m_SerializedData: []
   m_GUID: 9c8b787ebda286445bab97806bdde31a
   m_SerializeEntries:
+  - m_GUID: 07a64a4b215c3384ab4d8c746f36f16f
+    m_Address: Assets/Language/Table/NPC5/Table1/NPC5Table1 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 09d6258ae86fb874e9b433c26db58219
-    m_Address: Assets/Language/Table/Choose1 Table Shared Data.asset
+    m_Address: Assets/Language/TestTable/Choose1 Table Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 151543794558fb34b8f8d594d948b5d0
+    m_Address: Assets/Language/Table/NPC2/EndAnima/NPC2EndAnima Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28044ca120442764eb71dd3b44336b8c
+    m_Address: Assets/Language/Table/NPC3/Table2/NPC3Table2 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a1431e3d974f9f43b81c7d1b9c93968
+    m_Address: Assets/Language/Table/NPC1/NPC1Table1 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2bff2f7ec8b9b3341a122cabc991a4d8
+    m_Address: Assets/Language/Table/NPC2/Choose2/NPC2Choose2 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2caf8b2be156fc34e87a585a56e6e8cb
+    m_Address: Assets/Language/Table/Common/CommonTable Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e63ba8737b2e214ca867ffaeb6a8a2a
+    m_Address: Assets/Language/Table/NPC1/table2/NPC1Table2 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fdb481f933a535408509ecad0726205
+    m_Address: Assets/Language/Table/NPC0/NPC0Table Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3c5e1ab5867d4a4469a136091754c5ac
+    m_Address: Assets/Language/Table/NPC2/Table1/NPC2Table1 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 518041d08a8387d418da6e25ccadcbc4
+    m_Address: Assets/Language/Table/NPC4/Table1/NPC4Table1 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5193ccfe259ca7a44beb921a498c0c30
+    m_Address: Assets/Language/Table/NPC5/Choose1/NPC5Choose1 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 651e632019557564d9072e84f4543ee0
+    m_Address: Assets/Language/Table/NPC5/Table2/NPC5Table2 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a2059411d1ccfa48b48838c201533a2
+    m_Address: Assets/Language/Table/NPC3/Choose2/NPC3Choose2 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 790a69639bc55a74593aece2bb4641f4
+    m_Address: Assets/Language/Table/NPC4/EndAnima/NPC4EndAnima Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7c8e4be61ddc211469523276c76a7998
+    m_Address: Assets/Language/Table/NPC1/Choose1/NPC1Choose1 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f33054a31c1aae4980978cd72aff05c
+    m_Address: Assets/Language/Table/NPC1/Choose2/NPC1Choose2 Shared Data.asset
     m_ReadOnly: 1
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 945ed2e87a6d2344882f44095413081a
-    m_Address: Assets/Language/New Table Shared Data.asset
+    m_Address: Assets/Language/TestTable/New Table Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95d0892abf4cc0e409233af04c10e4ce
+    m_Address: Assets/Language/Table/NPC3/EndAnima/NPC3EndAnima Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96147e68f4d83f44692dca9016e983e2
+    m_Address: Assets/Language/Table/NPC1/EndAnima/NPC1EndAnimaTable Shared Data.asset
     m_ReadOnly: 1
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a3d76eb3a2fa4e540b9629e6586790ec
-    m_Address: Assets/Language/Table/Choose2 Table Shared Data.asset
+    m_Address: Assets/Language/TestTable/Choose2 Table Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b38c6df39912ad5499978875b9048a30
+    m_Address: Assets/Language/Table/NPC4/Table2/NPC4Table2 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b690e1b5569733e46ba27ae919a032b4
+    m_Address: Assets/Language/Table/NPC5/Choose2/NPC5Choose2 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b6c7f999626ea684baf50a8795652f6f
+    m_Address: Assets/Language/Table/NPC3/Choose1/NPC3Choose1 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd490968445da3143bfe4cad47a30ca3
+    m_Address: Assets/Language/Table/NPC2/Table2/NPC2Table2 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c98aac7568fe18545a046dc1533d660c
+    m_Address: Assets/Language/Table/NPC4/Choose1/NPC4Choose1 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ccca41b065b27af4692c6434a533849c
+    m_Address: Assets/Language/Table/NPC2/Choose1/NPC2Choose1 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ccf70b566e7580447974da710d99c766
+    m_Address: Assets/Language/Table/NPC4/Choose2/NPC4Choose2 Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd979e925d900584b8eb2dac20a6ba16
+    m_Address: Assets/Language/Table/NPC5/EndAnima/NPC5EndAnima Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e052cccd673599b41b4fe8d309498367
+    m_Address: Assets/Language/Table/NPC3/Table1/NPC3Table1 Shared Data.asset
     m_ReadOnly: 1
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0

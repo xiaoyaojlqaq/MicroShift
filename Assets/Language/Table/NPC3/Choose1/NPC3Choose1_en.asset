@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC3Choose1_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: b6c7f999626ea684baf50a8795652f6f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 3704473829376
+    m_Localized: 'The letter was soaked to pulp by the rain in the forest. Only one
+      line survived: "If there is a next life, let me hear this tune again.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3940013359104
+    m_Localized: "The rain blurred most of the writing. All I could make out was
+      what he wrote at the end \u2014 that he was sorry he never made it out of that
+      forest downpour, and that you should stop waiting for him all alone. Listen,
+      the music box still plays.\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 3997936697344
+    m_Localized: 'I knew he never let me down... At last I do not have to argue with
+      anyone any more. I will go now, and listen to you play the tune to the end...
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4069319557120
+    m_Localized: a
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

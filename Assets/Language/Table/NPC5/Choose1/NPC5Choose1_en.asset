@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: NPC5Choose1_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 5193ccfe259ca7a44beb921a498c0c30, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 10057644818432
+    m_Localized: " I did not open it. This really is a genuine specimen \u2014 your
+      daughter was jealous of you back then.\n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10132068548608
+    m_Localized: ' The case is sealed perfectly, and the polar ice flower inside
+      is flawless. You are the greatest of scholars, and it was your daughter''s
+      petty jealousy that made her throw away your life''s work.
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10209101135872
+    m_Localized: 'That is right... I am the most perfect, and she is the one who
+      wronged me... No one is going to laugh at me!
+
+'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 10263375429632
+    m_Localized: a
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

@@ -19,8 +19,7 @@ public class TimeSpaceShiftShaderControl : MonoBehaviour
     public RawImage rawImage;
 
     [HideInInspector]public PlayableDirector playable;
-
-    public PlayerControl playerControl;
+    public RenderTexture[] renders;
     private void Awake()
     {
         if (instance == null)
@@ -39,11 +38,33 @@ public class TimeSpaceShiftShaderControl : MonoBehaviour
         playable = GetComponent<PlayableDirector>();
         isIncrease = true;
         material = rawImage.material;
+        NemuManager.instance.SetResolutionAction += (resolution) =>
+        {
+            switch (resolution)
+            {
+                case Resolution.R1920_1080:
+                    SetRenderTX(0);
+                    break;
+
+                case Resolution.R2560_1440:
+                    SetRenderTX(1);
+                    break;
+
+                case Resolution.R2560_1600:
+                    SetRenderTX(2);
+                    break;
+            }
+        };
     }
 
     private void Update()
     {
         Show();
+    }
+
+    void SetRenderTX(int index)
+    {
+        material.SetTexture("_Texture2D", renders[index]);
     }
     void Show()
     {

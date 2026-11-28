@@ -21,6 +21,8 @@ public class NPCIdleState : INPCState
 
     public void UpdateState()
     {
+        control.SleepTrigger();
+
         //if(control.DialogueTrigger())
         //{
         //    control.SwitchState(StateType.Dialogue);

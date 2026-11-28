@@ -4,8 +4,14 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Localization.Components;
 
+
+public enum NPCType
+{
+    NPC0,NPC1,NPC2, NPC3, NPC4, NPC5,
+}
 public class NPCControl : MonoBehaviour
 {
+    public NPCType currNPC;
     public float runSpeed;
     public float jumpForce;
     public GameObject WaitDialogueImage;
@@ -13,8 +19,8 @@ public class NPCControl : MonoBehaviour
     [HideInInspector]public Rigidbody2D rigidbody;
     public Collider2D coll;
     public Collider2D trigger;
-    Dictionary<StateType, INPCState> states;
-    INPCState currState;
+    public Dictionary<StateType, INPCState> states;
+    [HideInInspector]public INPCState currState;
 
     public float[] idleTimeRange;
     public float[] runTimeRange;
@@ -35,32 +41,61 @@ public class NPCControl : MonoBehaviour
     [HideInInspector]public bool isEnterDialogue;
     [HideInInspector] public LocalizeStringEvent stringEvent;
     [HideInInspector]public Animator animator;
+    public Transform bedTrans;
+    [HideInInspector]public bool isSleep;
 
-    private void Awake()
+    public static bool IsSleep;
+    public int sceneIndex;
+    public virtual void Awake()
     {
+        switch (currNPC)
+        {
+            case NPCType.NPC0:
+                currLocalizationTable = AllNPCInfor.instance.NPC0CurrDialogueIndex;
+                break;
+            case NPCType.NPC1:
+                currLocalizationTable = AllNPCInfor.instance.NPC1CurrDialogueIndex;
+                break;
+            case NPCType.NPC2:
+                currLocalizationTable = AllNPCInfor.instance.NPC2CurrDialogueIndex;
+                break;
+            case NPCType.NPC3:
+                currLocalizationTable = AllNPCInfor.instance.NPC3CurrDialogueIndex;
+                break;
+            case NPCType.NPC4:
+                currLocalizationTable = AllNPCInfor.instance.NPC4CurrDialogueIndex;
+                break;
+            case NPCType.NPC5:
+                currLocalizationTable = AllNPCInfor.instance.NPC5CurrDialogueIndex;
+                break;
+        }
+
         states = new Dictionary<StateType, INPCState>()
         {
             {StateType.Idle, new NPCIdleState(this)},
             {StateType.Run, new NPCRunState(this)},
-            {StateType.Dialogue,new NPCDialogueState(this) }
+            {StateType.Dialogue,new NPCDialogueState(this) },
+            {StateType.GotoSleep,new NPCGoToSleepState(this) },
         };
 
         rigidbody = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
         stringEvent = GetComponent<LocalizeStringEvent>();
+        IsSleep = false;
     }
     // Start is called before the first frame update
-    void Start()
+    public virtual void Start()
     {
         currState = states[StateType.Idle];
         currState.EnterState();
     }
 
     // Update is called once per frame
-    void Update()
+    public virtual void Update()
     {
         canvas.position = transform.position;
-        DialogueTrigger();
+        if (WorldTime.isDaytime) DialogueTrigger();
+        
         currState.UpdateState();
     }
 
@@ -79,7 +114,22 @@ public class NPCControl : MonoBehaviour
         }
         return false;
     }
+
+    public void SleepTrigger()
+    {
+        if (!WorldTime.isDaytime)
+        {
+            SwitchState(StateType.GotoSleep);
+        }
+    }
+
+    
+    private void OnDestroy()
+    {
+        IsSleep = true;
+    }
 }
+
 public enum StateType
 {
     Idle,
@@ -87,4 +137,6 @@ public enum StateType
     Run,
 
     Dialogue,
+
+    GotoSleep,
 }

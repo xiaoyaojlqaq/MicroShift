@@ -36,4 +36,20 @@ public class AllNPCInfor : MonoBehaviour
             Destroy(gameObject);
         }
     }
+
+
+    public void CheckEndAnima()
+    {
+        if (NPC1CurrDialogueIndex == 2 && NPC2CurrDialogueIndex == 2 && NPC3CurrDialogueIndex == 2 && NPC4CurrDialogueIndex == 2 && NPC5CurrDialogueIndex == 2)
+        {
+            if (HealthManager.instance.currHealth >= 3)
+            {
+                LastEndControl.instance.PlayEnd(true);
+            }
+            else
+            {
+                LastEndControl.instance.PlayEnd(false);
+            }
+        }
+    }
 }

@@ -19,6 +19,10 @@ MonoBehaviour:
     m_Key: npc0
     m_Metadata:
       m_Items: []
+  - m_Id: 634553619759104
+    m_Key: choose1
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

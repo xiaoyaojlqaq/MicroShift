@@ -1,7 +1,4 @@
-using System.Collections;
-using System.Collections.Generic;
-using Unity.VisualScripting;
-using UnityEditor.ShaderGraph;
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -33,7 +30,7 @@ public class NPCDialogueState : INPCState
         {
             control.SwitchState(StateType.Idle);
         }
-
+        
     }
 
     public void ExitState()
@@ -41,8 +38,11 @@ public class NPCDialogueState : INPCState
         control.WaitDialogueImage.SetActive(false);
         control.DialogueImage.SetActive(false);
         control.isEnterDialogue = false;
+        InputManager.Instance.InteractPerformed -= WaitForDialogue;
     }
 
+    
+    
     void WaitForDialogue(InputAction.CallbackContext ctx)
     {
         control.WaitDialogueImage.SetActive(false);

@@ -91,6 +91,7 @@ public class TimeSpaceShiftShaderControl : MonoBehaviour
     public void PlayAnima()
     {
         playable.Play();
+        AudioManager.instance.PlayAudio(AudioClipType.Shift);
         isPlay = true;
     }
 }

@@ -10,9 +10,9 @@ public class SceneShadow : MonoBehaviour
     public Transform shadow3;
     public static PlayerControl player;
 
-    public float shadow1Speed=0.6f;
-    public float shadow2Speed=0.4f;
-    public float shadow3Speed=0.2f;
+    float shadow1Speed=0.6f;
+    float shadow2Speed=0.4f;
+    float shadow3Speed=0.2f;
 
     private float timer;
     private void Start()

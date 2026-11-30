@@ -87,6 +87,14 @@ MonoBehaviour:
     m_Key: NPC5Name
     m_Metadata:
       m_Items: []
+  - m_Id: 4298542417494016
+    m_Key: resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4299034212220928
+    m_Key: language
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

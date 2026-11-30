@@ -17,7 +17,18 @@ MonoBehaviour:
   m_SharedData: {fileID: 11400000, guid: 790a69639bc55a74593aece2bb4641f4, type: 2}
   m_Metadata:
     m_Items: []
-  m_TableData: []
+  m_TableData:
+  - m_Id: 630800019668992
+    m_Localized: "Bro, that ledge has cracked. It can't hold the weight of both of
+      us. If I just let go and jumped, I know you too well\u2014you'd lunge for me,
+      and we'd both fall to our deaths. So I had no choice but to steal the wind
+      lantern and hurl some cruel words at you just to make you let go... I wedged
+      the lit lantern into the rock face right below us as a marker. When the rescue
+      team sees the light, they'll follow the cliff up to you. Hate me, bro. As long
+      as you're consumed with the urge to settle the score with me, you'll be able
+      to grit your teeth and survive the freezing dark until daybreak."
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

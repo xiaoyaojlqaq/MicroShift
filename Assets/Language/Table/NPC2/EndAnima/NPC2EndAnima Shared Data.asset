@@ -14,7 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_TableCollectionName: NPC2EndAnima
   m_TableCollectionNameGuidString: 151543794558fb34b8f8d594d948b5d0
-  m_Entries: []
+  m_Entries:
+  - m_Id: 628267817680896
+    m_Key: NPC2EndAnima
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

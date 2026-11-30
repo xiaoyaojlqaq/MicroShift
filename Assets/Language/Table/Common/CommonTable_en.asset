@@ -90,6 +90,14 @@ MonoBehaviour:
     m_Localized: 'Current order : Polar scientist'
     m_Metadata:
       m_Items: []
+  - m_Id: 4298542417494016
+    m_Localized: resolution
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4299034212220928
+    m_Localized: language
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

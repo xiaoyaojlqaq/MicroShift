@@ -39,6 +39,10 @@ MonoBehaviour:
 '
     m_Metadata:
       m_Items: []
+  - m_Id: 4667603468288
+    m_Localized: a
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

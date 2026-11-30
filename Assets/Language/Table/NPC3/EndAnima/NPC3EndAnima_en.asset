@@ -17,7 +17,15 @@ MonoBehaviour:
   m_SharedData: {fileID: 11400000, guid: 95d0892abf4cc0e409233af04c10e4ce, type: 2}
   m_Metadata:
     m_Items: []
-  m_TableData: []
+  m_TableData:
+  - m_Id: 630175458443264
+    m_Localized: Irene, I've had enough of this wretched, backwoods forest. The president
+      of the city's merchant guild is willing to sponsor me, but only if I marry
+      into his family. I didn't have the guts to break up with you face to face,
+      so I'm just leaving this music box in the tree hollow. Don't wait for me. I'm
+      never coming back.
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

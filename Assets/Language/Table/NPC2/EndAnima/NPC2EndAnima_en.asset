@@ -17,7 +17,15 @@ MonoBehaviour:
   m_SharedData: {fileID: 11400000, guid: 151543794558fb34b8f8d594d948b5d0, type: 2}
   m_Metadata:
     m_Items: []
-  m_TableData: []
+  m_TableData:
+  - m_Id: 628267817680896
+    m_Localized: Master, you've been in a coma with a high fever for three days.
+      I haven't taken a single sip from the water skin; I saved every drop to keep
+      you alive when you wake up. I'm heading out to scout ahead for an oasis. If
+      I don't make it back... please, take this water and find your way out of this
+      desert.
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

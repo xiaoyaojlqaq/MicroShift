@@ -4,7 +4,6 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 using TMPro;
-using UnityEditor.Localization;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.Localization.Components;
@@ -54,14 +53,13 @@ public class DialogueManager : MonoBehaviour
             Debug.Log("not found table");
             return;
         }
-
+        PlayerControl.canMove = false;
         playerControl.stringEvent.SetTable(tableName);
         nPCControl.stringEvent.SetTable(tableName);
     }
     
     public void DialogueShow(DialogueInfo dialogueInfo, PlayerControl playerControl, NPCControl nPCControl)
     {
-        PlayerControl.canMove = false;
         if (!isInitLocatization)
         {
             isInitLocatization = true;
@@ -139,12 +137,14 @@ public class DialogueManager : MonoBehaviour
             SetNumb(nPCControl.currNPC);
             nPCControl.currLocalizationTable++;
             Debug.Log("dialogue end");
-
+            CurrActionCanvas.localize.SetEntry(null);
+            CurrActionCanvas.text.text = null;
             playerControl.DialogueImage.SetActive(false);
             nPCControl.DialogueImage.SetActive(false);
             index = 0;
             isInitLocatization = false;
             PlayerControl.canMove = true;
+            Invoke("CleckEnd", 2);
             return;
         }
         else if (resultTable.GetEntry("bad" + index.ToString()) != null)
@@ -154,12 +154,14 @@ public class DialogueManager : MonoBehaviour
             SetNumb(nPCControl.currNPC);
             nPCControl.currLocalizationTable++;
             Debug.Log("dialogue end");
-
+            CurrActionCanvas.localize.SetEntry(null);
+            CurrActionCanvas.text.text = null;
             playerControl.DialogueImage.SetActive(false);
             nPCControl.DialogueImage.SetActive(false);
             index = 0;
             isInitLocatization = false;
             PlayerControl.canMove = true;
+            Invoke("CleckEnd", 2);
             return;
         }
         else
@@ -197,17 +199,11 @@ public class DialogueManager : MonoBehaviour
                         break;
                 }
             }
-            else
-            {
-                CurrActionCanvas.localize.SetEntry(null);
-                Debug.Log("null");
-            }
             Debug.Log("dialogue end");
 
             playerControl.DialogueImage.SetActive(false);
             nPCControl.DialogueImage.SetActive(false);
             index = 0;
-            isInitLocatization = false;
             PlayerControl.canMove = true;
             return;
         }
@@ -239,6 +235,11 @@ public class DialogueManager : MonoBehaviour
         }
     }
 
+
+    public void CleckEnd()
+    {
+        AllNPCInfor.instance.CheckEndAnima();
+    }
     public void ExitDialogue()
     {
         chooseNumb = 0;

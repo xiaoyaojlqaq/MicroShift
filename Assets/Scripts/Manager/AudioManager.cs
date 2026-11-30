@@ -29,6 +29,7 @@ public class AudioManager : MonoBehaviour
     public AudioSource UIAudio;
     public AudioClip clickClip;
     public AudioClip nemuClip;
+    public AudioClip shifftClip;
 
     private void Awake()
     {
@@ -88,6 +89,10 @@ public class AudioManager : MonoBehaviour
         {
             UIAudio.PlayOneShot(nemuClip);
         }
+        if (audioClipType == AudioClipType.Shift)
+        {
+            UIAudio.PlayOneShot(shifftClip);
+        }
     }
 }
 public enum AudioClipType
@@ -97,4 +102,5 @@ public enum AudioClipType
     PlayerJump,
     ButtonClick,
     OpenNemu,
+    Shift,
 }

@@ -24,6 +24,10 @@ MonoBehaviour:
       my glory and innocence, is it not?\n"
     m_Metadata:
       m_Items: []
+  - m_Id: 634553619759104
+    m_Localized: a
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

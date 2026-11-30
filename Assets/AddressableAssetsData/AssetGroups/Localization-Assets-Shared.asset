@@ -62,6 +62,11 @@ MonoBehaviour:
     m_ReadOnly: 1
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 31e4d1e4629825946905afd6e72e4f1f
+    m_Address: Assets/Language/Table/LastEnd/LastEnd Shared Data.asset
+    m_ReadOnly: 1
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3c5e1ab5867d4a4469a136091754c5ac
     m_Address: Assets/Language/Table/NPC2/Table1/NPC2Table1 Shared Data.asset
     m_ReadOnly: 1

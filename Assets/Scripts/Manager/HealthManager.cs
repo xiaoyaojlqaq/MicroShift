@@ -34,7 +34,7 @@ public class HealthManager : MonoBehaviour
         currHealth = Mathf.Clamp(currHealth, 0, maxHealth);
         for(int i = 0; i <= currHealth; i++)
         {
-            leafs[i].GetComponent<Image>().DOFade(1, 0.5f);
+            leafs[i].GetComponent<Image>().DOFade(1, 0.5f); 
         }
     }
 

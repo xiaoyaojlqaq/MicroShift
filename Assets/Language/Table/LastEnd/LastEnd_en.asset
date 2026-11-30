@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: LastEnd_en
+  m_EditorClassIdentifier: 
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: 31e4d1e4629825946905afd6e72e4f1f, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 4699242496
+    m_Localized: "Me \"Sometimes the truth cuts like a knife, and sometimes a lie
+      warms like the sun. As a spirit slipping through the cracks of time, I finally
+      get it: saving someone isn't about rigidly digging up the past\u2014it's about
+      actually hearing the cries deep inside their soul.\""
+    m_Metadata:
+      m_Items: []
+  - m_Id: 275475120128
+    m_Localized: As they finally let go of their regrets and drift off peacefully,
+      the twisted layers of time settle back down. And as for me, I'll become the
+      spring breeze sweeping across the land, watching over this world that's finally
+      come back to life.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 6859309056
+    m_Localized: Me "I found all their lost stuff from way back when, yet I couldn't
+      untie the knots in their hearts... Some broke down over the harsh truth, while
+      others lost their minds to cold lies."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 293963612160
+    m_Localized: "All that heavy resentment finally crushed the fragile line between
+      worlds. The World Tree is withering away in pain, and me? I\u2019m stuck forever
+      in this endless, dark storm of tangled time..."
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

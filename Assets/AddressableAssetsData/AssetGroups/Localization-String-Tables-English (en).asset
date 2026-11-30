@@ -186,6 +186,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale-en
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d48c6a76333c55849914d354a3236c11
+    m_Address: LastEnd_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d5783c4ff3e32944f95ff68f39d4ddaf
     m_Address: NPC3Table1_en
     m_ReadOnly: 1

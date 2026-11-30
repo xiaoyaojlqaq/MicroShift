@@ -28,19 +28,19 @@ public class ButtonAnima : MonoBehaviour,IPointerEnterHandler,IPointerExitHandle
     void Click()
     {
         AudioManager.instance.PlayAudio(AudioClipType.ButtonClick);
-        rectTransform.DOScale(clickScale, 0.5f).SetUpdate(true).OnComplete(() =>
+        rectTransform.DOScale(clickScale, 0.2f).SetUpdate(true).OnComplete(() =>
         {
-            rectTransform.DOScale(1, 0.5f).SetUpdate(true);
+            rectTransform.DOScale(1, 0.2f).SetUpdate(true);
         });
     }
 
     void IPointerEnterHandler.OnPointerEnter(PointerEventData eventData)
     {
-        rectTransform.DOScale(choosedScale, 0.5f).SetUpdate(true);
+        rectTransform.DOScale(choosedScale, 0.2f).SetUpdate(true);
     }
     public void OnPointerExit(PointerEventData eventData)
     {
-        rectTransform.DOScale(1, 0.5f).SetUpdate(true);
+        rectTransform.DOScale(1, 0.2f).SetUpdate(true);
     }
     // Start is called before the first frame update
 

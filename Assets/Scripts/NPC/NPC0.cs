@@ -2,8 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Localization.Components;
-using static UnityEditor.Rendering.InspectorCurveEditor;
-using static UnityEditor.VersionControl.Asset;
 
 public class NPC0 : NPCControl
 {

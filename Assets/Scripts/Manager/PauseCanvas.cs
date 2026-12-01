@@ -54,6 +54,7 @@ public class PauseCanvas : MonoBehaviour
 
     void Show(InputAction.CallbackContext callbackContext)
     {
+        if(DeathCanvas.instance.isOpen) return;
         AudioManager.instance.PlayAudio(AudioClipType.OpenNemu);
         isOpen = !isOpen;
         if (isOpen) Time.timeScale = 0;

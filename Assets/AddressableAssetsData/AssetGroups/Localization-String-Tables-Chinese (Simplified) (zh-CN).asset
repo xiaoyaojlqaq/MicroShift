@@ -120,6 +120,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale-zh-CN
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 924b2b682834d764281d400da8862709
+    m_Address: CommonTable2_zh-CN
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-zh-CN
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 96e36c37eebfae143a6ea46093be447b
     m_Address: NPC1Table1_zh-CN
     m_ReadOnly: 1

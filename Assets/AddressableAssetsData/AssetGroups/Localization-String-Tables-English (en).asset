@@ -150,6 +150,12 @@ MonoBehaviour:
     m_SerializedLabels:
     - Locale-en
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b058a898b3b3ddd40bfeed3371cfe8f5
+    m_Address: CommonTable2_en
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-en
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b201dd51358c4db488f016f1c655b941
     m_Address: New Table_en
     m_ReadOnly: 1

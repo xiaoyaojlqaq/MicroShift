@@ -91,11 +91,35 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 4298542417494016
-    m_Localized: resolution
+    m_Localized: Resolution
     m_Metadata:
       m_Items: []
   - m_Id: 4299034212220928
-    m_Localized: language
+    m_Localized: Language
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4611442508087296
+    m_Localized: Full Screen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4673140610875392
+    m_Localized: Key Prompt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4674015727239168
+    m_Localized: Move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4674830420459520
+    m_Localized: Interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4675347775275008
+    m_Localized: Shrink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4675711958302720
+    m_Localized: Enter The Memory
     m_Metadata:
       m_Items: []
   references:

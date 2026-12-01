@@ -95,6 +95,30 @@ MonoBehaviour:
     m_Key: language
     m_Metadata:
       m_Items: []
+  - m_Id: 4611442508087296
+    m_Key: Full Screen
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4673140610875392
+    m_Key: Key Prompt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4674015727239168
+    m_Key: Move
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4674830420459520
+    m_Key: Interact
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4675347775275008
+    m_Key: shrink
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4675711958302720
+    m_Key: Enter The Memory
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

@@ -495,7 +495,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 390}
-  m_SizeDelta: {x: 480.7072, y: 100}
+  m_SizeDelta: {x: 445.3669, y: 100}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &177126878
 MonoBehaviour:
@@ -1482,6 +1482,7 @@ GameObject:
   - component: {fileID: 330539939}
   - component: {fileID: 330539938}
   - component: {fileID: 330539940}
+  - component: {fileID: 330539941}
   m_Layer: 5
   m_Name: Text (Legacy)
   m_TagString: Untagged
@@ -1504,10 +1505,10 @@ RectTransform:
   m_Father: {fileID: 1326230344}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 32, y: 0}
+  m_SizeDelta: {x: 736, y: 0}
+  m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &330539938
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1590,6 +1591,20 @@ MonoBehaviour:
   references:
     version: 2
     RefIds: []
+--- !u!114 &330539941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 330539936}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_HorizontalFit: 2
+  m_VerticalFit: 0
 --- !u!1 &388043338
 GameObject:
   m_ObjectHideFlags: 0
@@ -2116,7 +2131,7 @@ Canvas:
   m_OverrideSorting: 0
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
-  m_VertexColorAlwaysGammaSpace: 0
+  m_VertexColorAlwaysGammaSpace: 1
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -2823,6 +2838,7 @@ GameObject:
   - component: {fileID: 1252805480}
   - component: {fileID: 1252805479}
   - component: {fileID: 1252805481}
+  - component: {fileID: 1252805482}
   m_Layer: 5
   m_Name: Text (Legacy)
   m_TagString: Untagged
@@ -2844,11 +2860,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 177126877}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 0.5}
+  m_AnchorMax: {x: 0, y: 0.5}
+  m_AnchoredPosition: {x: 39, y: 0}
+  m_SizeDelta: {x: 333, y: 100}
+  m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1252805479
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2931,6 +2947,20 @@ MonoBehaviour:
   references:
     version: 2
     RefIds: []
+--- !u!114 &1252805482
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1252805477}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3245ec927659c4140ac4f8d17403cc18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_HorizontalFit: 2
+  m_VerticalFit: 0
 --- !u!1 &1263631348
 GameObject:
   m_ObjectHideFlags: 0
@@ -3055,7 +3085,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 390}
-  m_SizeDelta: {x: 480.7072, y: 100}
+  m_SizeDelta: {x: 641.366, y: 100}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1326230345
 MonoBehaviour:
@@ -3260,6 +3290,14 @@ PrefabInstance:
       propertyPath: m_FontData.m_Font
       value: 
       objectReference: {fileID: 12800000, guid: 7dc53f30d65885145ab3699a9521b0e8, type: 3}
+    - target: {fileID: 1774378058229799436, guid: 5ec52092cb514494c95a996a1f1325bc, type: 3}
+      propertyPath: m_SortingOrder
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 1774378058229799436, guid: 5ec52092cb514494c95a996a1f1325bc, type: 3}
+      propertyPath: m_VertexColorAlwaysGammaSpace
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3697154616050472754, guid: 5ec52092cb514494c95a996a1f1325bc, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -3350,7 +3388,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4254034015435954492, guid: 5ec52092cb514494c95a996a1f1325bc, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4732737654048887407, guid: 5ec52092cb514494c95a996a1f1325bc, type: 3}
       propertyPath: m_IsActive
@@ -3374,11 +3412,11 @@ PrefabInstance:
       objectReference: {fileID: 12800000, guid: 7dc53f30d65885145ab3699a9521b0e8, type: 3}
     - target: {fileID: 6960476329939474387, guid: 5ec52092cb514494c95a996a1f1325bc, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7849425207363192701, guid: 5ec52092cb514494c95a996a1f1325bc, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9021764096162031591, guid: 5ec52092cb514494c95a996a1f1325bc, type: 3}
       propertyPath: m_FontData.m_Font
@@ -4633,7 +4671,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1753680897806085154, guid: fe8a01afe459027458581a8b0766587f, type: 3}
       propertyPath: shiftRoomIndex
-      value: 4
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5591468180328011611, guid: fe8a01afe459027458581a8b0766587f, type: 3}
       propertyPath: m_LocalScale.x
@@ -4844,7 +4882,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 87697470097399977, guid: d621b3651563c464fa5386fbcbb97062, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 463730960195647102, guid: d621b3651563c464fa5386fbcbb97062, type: 3}
       propertyPath: m_IsActive
@@ -4932,7 +4970,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2367445473688443194, guid: d621b3651563c464fa5386fbcbb97062, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2567399935386360151, guid: d621b3651563c464fa5386fbcbb97062, type: 3}
       propertyPath: m_IsActive
@@ -4946,13 +4984,21 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4119632617719482240, guid: d621b3651563c464fa5386fbcbb97062, type: 3}
+      propertyPath: m_SortingOrder
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4119632617719482240, guid: d621b3651563c464fa5386fbcbb97062, type: 3}
+      propertyPath: m_VertexColorAlwaysGammaSpace
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4557855540878438098, guid: d621b3651563c464fa5386fbcbb97062, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7842724764039709691, guid: d621b3651563c464fa5386fbcbb97062, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8341790722697962747, guid: d621b3651563c464fa5386fbcbb97062, type: 3}
       propertyPath: m_IsActive
@@ -5297,7 +5343,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2927995036691863682, guid: 683a3bba112eae9489d1e4af33c09bac, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3520239324851543159, guid: 683a3bba112eae9489d1e4af33c09bac, type: 3}
       propertyPath: m_Color.a

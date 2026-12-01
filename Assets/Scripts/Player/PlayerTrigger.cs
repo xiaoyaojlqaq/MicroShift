@@ -19,6 +19,7 @@ public class PlayerTrigger : MonoBehaviour
     {
         if (collision.CompareTag("NPC") && WorldTime.isDaytime && !playerControl.isEnterDialogue)
         {
+            if (collision.GetComponentInParent<NPCControl>().currNPC != NPCType.NPC0 && !AllNPCInfor.isFinshNPC0) return;
             NPCControl nPCControl = collision.GetComponentInParent<NPCControl>();
             if (nPCControl.localizationTable.Length < nPCControl.currLocalizationTable + 1) return;
             Debug.Log("enter");

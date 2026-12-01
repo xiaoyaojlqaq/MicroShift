@@ -30,6 +30,10 @@ MonoBehaviour:
     m_Localized: "\u4E94\u5341\u5E74\uFF01\u6211\u50CF\u4E2A\u7B11\u8BDD\u4E00\u6837\u7B49\u4E86\u4E94\u5341\u5E74\uFF01\uFF01\u6211\u6068\u4ED6\uFF01\u6211\u6B7B\u4E5F\u4E0D\u4F1A\u539F\u8C05\u4ED6\uFF01\uFF01\n"
     m_Metadata:
       m_Items: []
+  - m_Id: 4270688092160
+    m_Localized: a
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

@@ -244,18 +244,14 @@ public class PlayerControl : MonoBehaviour
         Vector2 movement = context.ReadValue<Vector2>();
         if (Mathf.Abs(movement.x) > 0.01f)
         {
-            if (isInGround) PlayMoveEffect();
-            else StopMoveEffect();
+            PlayMoveEffect();
             facingDirection = Mathf.Sign(movement.x);
             ApplyScale();
         }
 
         pendingMovement = movement;
         if (!canMove) return;
-        if (isInGround)
-        {
-            AudioManager.instance.PlayAudio(AudioClipType.PlayerRun);
-        }
+        AudioManager.instance.PlayAudio(AudioClipType.PlayerRun);
     }
 
     private void MoveEnd(InputAction.CallbackContext context)

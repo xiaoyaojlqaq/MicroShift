@@ -2816,6 +2816,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Global Light 2D
       objectReference: {fileID: 0}
+    - target: {fileID: 5140338305988243054, guid: c79dc04e6452d4f44a774589b9f1124f, type: 3}
+      propertyPath: lastTime
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5140338305988243054, guid: c79dc04e6452d4f44a774589b9f1124f, type: 3}
+      propertyPath: timeScale
+      value: 0.08
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

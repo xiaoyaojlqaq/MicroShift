@@ -1,7 +1,7 @@
 # MicroShift
 
 一款 2D 平台解谜游戏，核心是**「体型变换」**与**「昼夜时空切换」**两个互相咬合的机制。
-个人独立开发，程序、关卡与演出均由本人完成。
+程序与演出均由xiaoyaojlqaq完成，美术及关卡设计由AquaZ1029完成。
 
 - Unity **2022.3 LTS** · URP 2D · Input System · Cinemachine · Timeline · Localization · Shader Graph
 - 12 个场景 / 39 个自研脚本 / 17 个预制体 / 约 2700 行 C#
